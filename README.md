@@ -8,10 +8,35 @@ load it, and eject it safely.
 
 Get the newest version from **[Releases](../../releases/latest)**:
 
-- **Mac** (Apple silicon, M1 and newer): `…-Mac.dmg`. Open it and drag the app to Applications.
-  The first time, **right-click the app and choose Open** (it isn't signed by Apple, so macOS asks once).
+- **Mac with Apple silicon** (M1 and newer): `…-Mac-Apple-silicon.dmg`
+- **Mac with Intel**: `…-Mac-Intel.dmg`
 - **Windows**: `…-Windows.zip`. Unzip it and run `Not ass call loader.exe`.
   If Windows SmartScreen appears, click **More info → Run anyway**.
+- **Fedora Linux**: `…-Fedora.rpm`. Double-click it to install.
+- **Other Linux**: `…-Linux-other.tar.gz`. Unpack it and run `install.sh`.
+
+Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M…" is Apple silicon,
+"Processor: Intel" is Intel.
+
+### Installing on a Mac (first time only)
+
+The app isn't signed by Apple, so the first time you open it macOS says it
+**"could not verify 'Not ass call loader' is free of malware"**. To open it anyway:
+
+1. Open the `.dmg` and drag **Not ass call loader** onto the **Applications** folder.
+2. Open the app from Applications. When the warning appears, click **Done** (not Move to Trash).
+3. Open **System Settings → Privacy & Security**, scroll down to the line about
+   "Not ass call loader", and click **Open Anyway**. Enter your Mac's password if asked.
+
+After that it opens normally. (Right-click → Open no longer skips this on newer macOS.)
+
+If macOS instead says the app **"is damaged and can't be opened"**, open **Terminal** and run:
+
+```
+xattr -cr "/Applications/Not ass call loader.app"
+```
+
+then open the app again.
 
 The app checks here for new versions and tells you when one is out.
 
