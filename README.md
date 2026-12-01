@@ -1,6 +1,6 @@
 # Hollerbox: downloads
 
-*(Formerly "Hollerbox". Same app, new name; your sound library carries over.)*
+*(Formerly "Not ass call loader". Same app, new name; your sound library carries over.)*
 
 A desktop app for managing electronic predator call sounds (FOXPRO-style calls such as the Prowler):
 keep a library of your sounds, sort them by animal, choose what goes on the call, back up the call,
